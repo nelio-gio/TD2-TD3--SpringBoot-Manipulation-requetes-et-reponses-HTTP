@@ -1,6 +1,5 @@
-package com.etudiant.td2;
+package com.etudiant.td3;
 
-import com.etudiant.td2.Student;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;

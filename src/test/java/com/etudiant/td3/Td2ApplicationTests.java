@@ -1,4 +1,4 @@
-package com.etudiant.td2;
+package com.etudiant.td3;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

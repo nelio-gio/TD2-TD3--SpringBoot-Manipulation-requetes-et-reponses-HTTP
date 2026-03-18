@@ -1,4 +1,4 @@
-package com.etudiant.td2;
+package com.etudiant.td3;
 
 public class Student {
 
